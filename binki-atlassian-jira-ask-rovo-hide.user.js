@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name binki-atlassian-jira-ask-rovo-hide
-// @version 1.0.0
+// @version 1.1.0
 // @homepageURL https://github.com/binki/binki-atlassian-jira-ask-rovo-hide
 // @match https://*.atlassian.net/*
 // ==/UserScript==
